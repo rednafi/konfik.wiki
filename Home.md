@@ -9,4 +9,5 @@ Welcome to the konfik wiki!
  ```
  Instead show `FileNotFoundError: Config file not found`
 
-* Investigate why the delay happens in the CLI when a key is not found
+* Investigate why the delay happens in the CLI when a key is not found (rich's `traceback.install()` is slow as fuck, get rid of that!)
+* Get rid of rich altogether in the next version!
