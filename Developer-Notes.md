@@ -14,5 +14,5 @@ This will ask for your PyPI username and password. I don't want to do this via C
 
 See codecov token in the secrets! 
 ```
-bash -c 'bash <(curl -s https://codecov.io/bash) -t $CODE_COV_TOKEN```
+bash -c 'bash <(curl -s https://codecov.io/bash) -t $CODE_COV_TOKEN
 ```
