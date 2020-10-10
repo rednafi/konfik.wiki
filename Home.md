@@ -11,3 +11,4 @@ Welcome to the konfik wiki!
 
 * Investigate why the delay happens in the CLI when a key is not found (rich's `traceback.install()` is slow as fuck, get rid of that!)
 * Get rid of rich altogether in the next version!
+* Add test for the CLI class (Still don't know how to properly test that one out.)
